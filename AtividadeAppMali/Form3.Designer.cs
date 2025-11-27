@@ -67,6 +67,7 @@
             // 
             // txtb
             // 
+            this.txtb.Enabled = false;
             this.txtb.Location = new System.Drawing.Point(428, 263);
             this.txtb.Multiline = true;
             this.txtb.Name = "txtb";
@@ -81,6 +82,7 @@
             this.btncalcularex2.TabIndex = 5;
             this.btncalcularex2.Text = "Calcular";
             this.btncalcularex2.UseVisualStyleBackColor = true;
+            this.btncalcularex2.Click += new System.EventHandler(this.btncalcularex2_Click);
             // 
             // btnlimparex2
             // 
@@ -90,6 +92,7 @@
             this.btnlimparex2.TabIndex = 7;
             this.btnlimparex2.Text = "Limpar";
             this.btnlimparex2.UseVisualStyleBackColor = true;
+            this.btnlimparex2.Click += new System.EventHandler(this.btnlimparex2_Click);
             // 
             // btnvoltarex2
             // 
@@ -99,6 +102,7 @@
             this.btnvoltarex2.TabIndex = 8;
             this.btnvoltarex2.Text = "Voltar";
             this.btnvoltarex2.UseVisualStyleBackColor = true;
+            this.btnvoltarex2.Click += new System.EventHandler(this.btnvoltarex2_Click);
             // 
             // frmexercicio2
             // 

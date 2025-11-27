@@ -37,5 +37,10 @@ namespace AtividadeAppMali
             Hide();
             ex3.Show();
         }
+
+        private void sairToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
     }
 }

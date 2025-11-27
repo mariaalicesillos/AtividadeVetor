@@ -35,6 +35,7 @@
             this.tsmiex1 = new System.Windows.Forms.ToolStripMenuItem();
             this.tsminegativo = new System.Windows.Forms.ToolStripMenuItem();
             this.tsmiex3 = new System.Windows.Forms.ToolStripMenuItem();
+            this.sairToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.menuStrip1.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -73,7 +74,8 @@
             this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.tsmiex1,
             this.tsminegativo,
-            this.tsmiex3});
+            this.tsmiex3,
+            this.sairToolStripMenuItem});
             this.menuStrip1.Location = new System.Drawing.Point(0, 0);
             this.menuStrip1.Name = "menuStrip1";
             this.menuStrip1.Size = new System.Drawing.Size(800, 24);
@@ -100,6 +102,13 @@
             this.tsmiex3.Size = new System.Drawing.Size(114, 20);
             this.tsmiex3.Text = "Exercício 3 - Cubo";
             this.tsmiex3.Click += new System.EventHandler(this.tsmiex3_Click);
+            // 
+            // sairToolStripMenuItem
+            // 
+            this.sairToolStripMenuItem.Name = "sairToolStripMenuItem";
+            this.sairToolStripMenuItem.Size = new System.Drawing.Size(38, 20);
+            this.sairToolStripMenuItem.Text = "Sair";
+            this.sairToolStripMenuItem.Click += new System.EventHandler(this.sairToolStripMenuItem_Click);
             // 
             // frmmenu
             // 
@@ -129,6 +138,7 @@
         private System.Windows.Forms.ToolStripMenuItem tsmiex1;
         private System.Windows.Forms.ToolStripMenuItem tsminegativo;
         private System.Windows.Forms.ToolStripMenuItem tsmiex3;
+        private System.Windows.Forms.ToolStripMenuItem sairToolStripMenuItem;
     }
 }
 
